@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Exceptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|c:\\users\\user\\desktop\\exceptions\\studentgroups\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|solutionrelative:studentgroups\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|c:\\users\\user\\desktop\\exceptions\\studentgroups\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|solutionrelative:studentgroups\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|c:\\users\\user\\desktop\\exceptions\\studentgroups\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}|StudentGroups\\StudentGroups.csproj|solutionrelative:studentgroups\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "StudentGroups\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Models\\Group.cs",
+              "RelativeToolTip": "StudentGroups\\Models\\Group.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:26:29.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentGroups\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Models\\Student.cs",
+              "RelativeToolTip": "StudentGroups\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:21:03.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Program.cs",
+              "RelativeDocumentMoniker": "StudentGroups\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Exceptions\\StudentGroups\\Program.cs",
+              "RelativeToolTip": "StudentGroups\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwHcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:33:39.366Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

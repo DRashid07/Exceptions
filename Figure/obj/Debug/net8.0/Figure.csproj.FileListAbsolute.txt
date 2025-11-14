@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Exceptions\Figure\bin\Debug\net8.0\Figure.exe
+C:\Users\User\Desktop\Exceptions\Figure\bin\Debug\net8.0\Figure.deps.json
+C:\Users\User\Desktop\Exceptions\Figure\bin\Debug\net8.0\Figure.runtimeconfig.json
+C:\Users\User\Desktop\Exceptions\Figure\bin\Debug\net8.0\Figure.dll
+C:\Users\User\Desktop\Exceptions\Figure\bin\Debug\net8.0\Figure.pdb
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.AssemblyInfo.cs
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.dll
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\refint\Figure.dll
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.pdb
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\Figure.genruntimeconfig.cache
+C:\Users\User\Desktop\Exceptions\Figure\obj\Debug\net8.0\ref\Figure.dll

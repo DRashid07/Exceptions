@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\bin\Debug\net8.0\Kelvin and Celcius.exe
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\bin\Debug\net8.0\Kelvin and Celcius.deps.json
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\bin\Debug\net8.0\Kelvin and Celcius.runtimeconfig.json
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\bin\Debug\net8.0\Kelvin and Celcius.dll
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\bin\Debug\net8.0\Kelvin and Celcius.pdb
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.AssemblyInfo.cs
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.dll
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\refint\Kelvin and Celcius.dll
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.pdb
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\Kelvin and Celcius.genruntimeconfig.cache
+C:\Users\User\Desktop\Exceptions\Kelvin and Celcius\obj\Debug\net8.0\ref\Kelvin and Celcius.dll

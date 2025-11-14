@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exceptions", "Exceptions\Exceptions.csproj", "{251A2BE8-95FA-40FA-9402-AEB57A76A28C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kelvin and Celcius", "Kelvin and Celcius\Kelvin and Celcius.csproj", "{21035B33-8579-4BE6-81B3-070BEB81EEDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Figure", "Figure\Figure.csproj", "{ED20F13D-07B6-40AC-9BCD-8DCC88F2A05F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IAccount PasswordChecker", "IAccount PasswordChecker\IAccount PasswordChecker.csproj", "{EE344156-03F9-45AC-853A-C840936F4B52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentGroups", "StudentGroups\StudentGroups.csproj", "{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{251A2BE8-95FA-40FA-9402-AEB57A76A28C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{251A2BE8-95FA-40FA-9402-AEB57A76A28C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{251A2BE8-95FA-40FA-9402-AEB57A76A28C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{251A2BE8-95FA-40FA-9402-AEB57A76A28C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21035B33-8579-4BE6-81B3-070BEB81EEDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21035B33-8579-4BE6-81B3-070BEB81EEDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21035B33-8579-4BE6-81B3-070BEB81EEDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21035B33-8579-4BE6-81B3-070BEB81EEDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED20F13D-07B6-40AC-9BCD-8DCC88F2A05F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED20F13D-07B6-40AC-9BCD-8DCC88F2A05F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED20F13D-07B6-40AC-9BCD-8DCC88F2A05F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED20F13D-07B6-40AC-9BCD-8DCC88F2A05F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE344156-03F9-45AC-853A-C840936F4B52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE344156-03F9-45AC-853A-C840936F4B52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE344156-03F9-45AC-853A-C840936F4B52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE344156-03F9-45AC-853A-C840936F4B52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3F69000-3F44-4AD6-A2FC-A2CD24AD9A27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23A92386-E549-477E-983B-625A2141D839}
+	EndGlobalSection
+EndGlobal
